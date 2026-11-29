@@ -9,7 +9,6 @@ An end-to-end machine learning pipeline that predicts machinery failure **48 hou
 - [Project Overview](#-project-overview)
 - [Key Features](#-key-features)
 - [Architecture](#-architecture)
-- [Project Structure](#-project-structure)
 - [Installation](#-installation)
 - [Usage](#-usage)
 - [Model Performance](#-model-performance)
