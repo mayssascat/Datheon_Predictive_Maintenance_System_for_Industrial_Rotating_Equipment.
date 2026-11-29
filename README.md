@@ -65,7 +65,7 @@ cd task1 && jupyter notebook task1_predictive_maintenance_eda.ipynb      # or: p
 | TWF (tool wear) | 46 | tool wear about 200-253 min, stochastic (no exact rule) |
 | RNF (random) | 19 | noise |
 
-![Correlation matrices](task1/fig1_correlations.png)
+![Correlation matrices](task1/correlations.png)
 
 ## Task 2 - Feature engineering and anomaly-detection modelling
 
@@ -86,7 +86,7 @@ cd task2 && jupyter notebook task2_feature_engineering_modeling.ipynb    # re-ru
 
 All four models are statistically indistinguishable (bootstrap 95% CI of the final model: 0.823-0.950). The final model is the tuned Random Forest + SMOTE; at threshold 0.553 it reaches precision 0.947, recall 0.794 and F1 0.864 on the hold-out set. Raising recall to 0.90 would cost precision (about 0.42).
 
-![Precision-Recall curves](task2/pr_curves.png)
+![Precision-Recall curves](pr_curves.png)
 
 **Score new data with the saved model:**
 
