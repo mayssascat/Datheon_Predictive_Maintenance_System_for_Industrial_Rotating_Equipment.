@@ -17,9 +17,8 @@ An end-to-end machine-learning project that detects machine failures from sensor
 
 ```
 .
-├── data/
-│   └── ai4i2020.csv                              # dataset (see Dataset & credits)
-├── task1/                                        # exploratory analysis
+                          
+├── task1/                                # exploratory analysis
 │   ├── task1_predictive_maintenance_eda.ipynb    # full analysis notebook (outputs included)
 │   ├── task1_eda_ai4i.py                         # script version, regenerates the figures
 │   └── fig1_correlations.png · fig2_imbalance_modes.png · fig3_distributions.png
