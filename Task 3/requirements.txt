@@ -1,0 +1,14 @@
+# --- service ---
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+# --- dashboard (st.fragment run_every + width="stretch" need a recent Streamlit) ---
+streamlit>=1.50
+plotly>=5.20
+requests>=2.31
+# --- model runtime: must match the versions the artifact was trained with (see model/model_card.json) ---
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+joblib==1.6.0
+numpy==2.5.4
+pandas==3.0.6
