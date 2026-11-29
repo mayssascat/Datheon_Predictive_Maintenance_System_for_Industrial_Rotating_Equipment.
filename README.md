@@ -69,32 +69,6 @@ Unplanned equipment failure is one of the costliest problems in industrial opera
 
 ---
 
-## 📂 Project Structure
-
-```
-predictive-maintenance/
-├── data/
-│   └── raw/                      # AI4I dataset (CSV)
-├── notebooks/
-│   └── 01_eda.ipynb              # Exploratory data analysis
-│   └── 02_modeling.ipynb         # Training & evaluation
-├── src/
-│   ├── features/
-│   │   └── engineering.py        # Feature engineering pipeline
-│   ├── models/
-│   │   ├── train.py              # Training script
-│   │   └── evaluate.py           # Metrics & PR-curve evaluation
-│   └── api/
-│       ├── main.py               # FastAPI app
-│       └── schemas.py            # Pydantic request/response models
-├── artifacts/
-│   └── model_v1.joblib           # Serialized trained model
-├── dashboard/
-│   └── app.py                    # Streamlit operational dashboard
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
 
 ---
 
